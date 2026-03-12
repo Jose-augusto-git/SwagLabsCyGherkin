@@ -1,0 +1,1 @@
+export const urlPage = 'https://www.saucedemo.com/'
